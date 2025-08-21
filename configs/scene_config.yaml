@@ -1,0 +1,10 @@
+# configs/scene_config.yaml
+# 场景配置文件
+
+scene_name: "简化经济模拟"
+total_steps: 5 # 模拟运行5天
+
+# 初始环境变量
+initial_cash: 10000
+economic_cycle: "繁荣" # 经济周期参数
+
